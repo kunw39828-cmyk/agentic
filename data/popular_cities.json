@@ -1,0 +1,112 @@
+[
+  {
+    "code": "qingdao",
+    "name": "青岛",
+    "province": "山东",
+    "city_tier": "T1.5",
+    "is_popular": true,
+    "latitude": 36.0671,
+    "longitude": 120.3826,
+    "aliases": ["岛城", "青岛市"]
+  },
+  {
+    "code": "beijing",
+    "name": "北京",
+    "province": "北京",
+    "city_tier": "T1",
+    "is_popular": true,
+    "latitude": 39.9042,
+    "longitude": 116.4074,
+    "aliases": ["帝都", "北京市"]
+  },
+  {
+    "code": "shanghai",
+    "name": "上海",
+    "province": "上海",
+    "city_tier": "T1",
+    "is_popular": true,
+    "latitude": 31.2304,
+    "longitude": 121.4737,
+    "aliases": ["魔都", "上海市"]
+  },
+  {
+    "code": "guangzhou",
+    "name": "广州",
+    "province": "广东",
+    "city_tier": "T1",
+    "is_popular": true,
+    "latitude": 23.1291,
+    "longitude": 113.2644,
+    "aliases": ["羊城", "广州市"]
+  },
+  {
+    "code": "shenzhen",
+    "name": "深圳",
+    "province": "广东",
+    "city_tier": "T1",
+    "is_popular": true,
+    "latitude": 22.5431,
+    "longitude": 114.0579,
+    "aliases": ["鹏城", "深圳市"]
+  },
+  {
+    "code": "hangzhou",
+    "name": "杭州",
+    "province": "浙江",
+    "city_tier": "T1.5",
+    "is_popular": true,
+    "latitude": 30.2741,
+    "longitude": 120.1551,
+    "aliases": ["杭州市"]
+  },
+  {
+    "code": "nanjing",
+    "name": "南京",
+    "province": "江苏",
+    "city_tier": "T1.5",
+    "is_popular": true,
+    "latitude": 32.0603,
+    "longitude": 118.7969,
+    "aliases": ["金陵", "南京市"]
+  },
+  {
+    "code": "chengdu",
+    "name": "成都",
+    "province": "四川",
+    "city_tier": "T1.5",
+    "is_popular": true,
+    "latitude": 30.5728,
+    "longitude": 104.0668,
+    "aliases": ["蓉城", "成都市"]
+  },
+  {
+    "code": "chongqing",
+    "name": "重庆",
+    "province": "重庆",
+    "city_tier": "T1.5",
+    "is_popular": true,
+    "latitude": 29.563,
+    "longitude": 106.5516,
+    "aliases": ["山城", "重庆市"]
+  },
+  {
+    "code": "xian",
+    "name": "西安",
+    "province": "陕西",
+    "city_tier": "T1.5",
+    "is_popular": true,
+    "latitude": 34.3416,
+    "longitude": 108.9398,
+    "aliases": ["长安", "西安市"]
+  },
+  {
+    "code": "wuhan",
+    "name": "武汉",
+    "province": "湖北",
+    "city_tier": "T1.5",
+    "is_popular": true,
+    "latitude": 30.5928,
+    "longitude": 114.3055,
+    "aliases": ["江城", "武汉市"]
+  }
+]
